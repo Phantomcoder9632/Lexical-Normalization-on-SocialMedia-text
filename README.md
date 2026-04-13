@@ -54,6 +54,3 @@ The project progressed through four distinct neural generations:
 
 ---
 
-## 📝 Citation & Recording
-This research was finalized and verified on 2026-03-30.
-*Verified by Antigravity AI*
