@@ -1,0 +1,25 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Data
+Dataset/
+Signal_from_Human_Noise.pdf
+
+# Documentation
+*.md
+!README.md
+
+# Large Models (>50MB)
+Models/best_seq2seq.pt
+Models/v4_ran/model.safetensors
+
+# Local System Files
+desktop.ini
+.DS_Store

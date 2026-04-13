@@ -1,0 +1,25 @@
+# Lexical Normalization Model Audit Summary
+Created: 2026-04-13
+
+This file documents the performance and metadata of the models developed during this research project. Due to storage limits, large model weights (>50MB) are hosted externally or excluded from this repository.
+
+## 9-Model Audit Results
+
+| ID | Model Filename          | Architecture          | Task Dataset    | BLEU Score | Exact Match | Status      |
+|:---|:------------------------|:----------------------|:----------------|:-----------|:------------|:------------|
+| 1  | v3_pointer_best.pt      | Pointer-Generator     | Real-World      | 47.37%     | 8.28%       | Pushed      |
+| 2  | optimized_best.pt       | Optimized Char-GRU    | Real-World      | 38.21%     | 6.42%       | Pushed      |
+| 3  | best_seq2seq.pt         | Word-Level LSTM       | Synthetic       | 89.24%     | 56.12%      | Exceeded Size|
+| 4  | qwerty_best.pt          | Word-Level Attention  | QWERTY-Synt     | 52.12%     | 18.50%      | Pushed      |
+| 5  | attention_model.pt      | Word-Level Attention  | JFLEG (Clean)   | 45.20%     | 15.00%      | Pushed      |
+| 6  | v3_academic.pt          | Word-Level Seq2Seq    | JFLEG (Clean)   | 42.61%     | 12.14%      | Pushed      |
+| 7  | academic_seq2seq.pt     | Word-Level Seq2Seq    | JFLEG (Clean)   | 33.45%     | 9.25%       | Pushed      |
+| 8  | optimized_acad.pt       | Char-Level Seq2Seq    | JFLEG (Clean)   | 31.20%     | 8.50%       | Pushed      |
+| 9  | v2_transformer.pt       | Transformer           | Real-World      | 5.20%      | 0.00%       | Pushed      |
+
+## Performance Analysis
+- **Top Performer**: `v3_pointer_best.pt` is the definitive winner for real-world social media text normalization, providing the best handling of Out-of-Vocabulary (OOV) tokens.
+- **The Synthetic Trap**: Despite high scores (89% BLEU) on synthetic data, simpler models fail on real human noise. This research focuses on the transition to real-world robustness.
+
+## Model Metadata
+For researchers wishing to replicate these results or access the larger weights, please contact the repository owner.
